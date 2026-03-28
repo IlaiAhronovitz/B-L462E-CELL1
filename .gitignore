@@ -1,0 +1,36 @@
+# Build artifacts
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.a
+
+# STM32CubeIDE
+.settings/
+.cproject
+.project
+*.launch
+*.launch.*
+Middlewares/
+Drivers/STM32*
+Drivers/CMSIS
+
+# Large firmware zips (keep patch only — small)
+firmware/stm32cubeexpansion-cellular-v7-1-0.zip
+firmware/stm32cubeexpansion-cellular-freertos-v7-1-0.zip
+
+# Hardware BOM/BDP/manufacturing zips
+hardware/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*~

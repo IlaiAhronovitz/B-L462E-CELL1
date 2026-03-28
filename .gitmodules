@@ -1,0 +1,3 @@
+[submodule "firmware/drivers/lsm303agr-pid"]
+	path = firmware/drivers/lsm303agr-pid
+	url = https://github.com/STMicroelectronics/lsm303agr-pid.git
